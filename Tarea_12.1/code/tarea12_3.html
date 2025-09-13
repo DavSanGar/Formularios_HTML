@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <!-- Título para el navegador y los buscadores -->
+    <title>Clase 11 - Formularios II</title>
+
+    <!-- Descripción de la página para los buscadores -->
+    <meta
+      name="description"
+      content="Página de ejemplos vistos en la clase 11: Formularios II"
+    />
+
+    <!-- Palabras clave para los buscadores -->
+    <meta name="keywords" content="p, h1, h2, h3, h4, h5" />
+
+    <!-- Autor de la página -->
+    <meta name="author" content="@bienvenidosaez" />
+
+    <!-- Favicon de la página -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+    <!-- Codificación-->
+    <meta charset="UTF-8" />
+
+    <!-- Para que la web sea responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Para algunos navegadores móviles -->
+    <meta name="theme-color" content="#1e7bbf" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Tareas clase 12</h1>
+      <p><a href="index.html">👈 Volver atrás</a></p>
+      <hr />
+    </header>
+
+    <main>
+      <form action="#" method="get">
+        <h2>Rellena tu CV</h2>
+
+        <fieldset>
+          <legend>Datos personales</legend>
+          <p>
+            <label for="prov">Provincia</label> <br>
+            <select name="provincia" id="prov" required>
+              <option value="">-Seleccione-</option>
+              <option value="Madrid">Madrid</option>
+              <option value="Barcelona">Barcelona</option>
+              <option value="Valencia">Valencia</option>
+              <option value="Cádiz">Cádiz</option>
+              <option value="Bilbao">Bilbao</option>
+            </select>
+          </p>
+          
+          <p>Fecha de nacimiento <br>
+          
+            <label for="dia"></label>
+            <input type="number" size="2" name="dia" id="dia" min="1" max="31" placeholder="Dia" required> de
+            <label for="mes"></label>
+            <select name="mes" id="mes" required>
+              <option value="">-Seleccione-</option>
+              <option value="Enero">Enero</option>
+              <option value="Febrero">Febrero</option>
+              <option value="Marzo">Marzo</option>
+              <option value="Abril">Abril</option>
+              <option value="Mayo">Mayo</option>
+              <option value="Junio">Junio</option>
+              <option value="Julio">Julio</option>
+              <option value="Agosto">Agosto</option>
+              <option value="Septiembre">Septiembre</option>
+              <option value="Octubre">Octubre</option>
+              <option value="Noviembre">Noviembre</option>
+              <option value="Diciembre">Diciembre</option>
+            </select> de
+            <label for="año"></label>
+            <input type="number" size="4" name="año" min="1925" max="2025" id="año" placeholder="Año" required>
+          </p>
+
+          <p>Temas de interés <br>
+          
+            <label for="interes"></label>
+            <select name="interes" id="interes" size="5" multiple>
+              <option value="">-Seleccione-</option>
+              <option value="Deporte">Deporte</option>
+              <option value="Arte">Arte</option>
+              <option value="Cine">Cine</option>
+              <option value="Moda">Moda</option>
+              <option value="Tecnología">Tecnología</option>
+              <option value="Gastronomía">Gastronomía</option>
+              <option value="Videojuegos">Videojuegos</option>
+              <option value="Viajes">Viajes</option>
+            </select>
+
+          </p>
+            
+        <button>Enviar</button>
+      </form>
+    </main>
+
+    <hr />
+    <footer>© David SG ©</footer>
+  </body>
+</html>
